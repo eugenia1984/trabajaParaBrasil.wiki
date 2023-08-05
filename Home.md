@@ -24,6 +24,12 @@ Nuestro programa se divide en 8 módulos, cubriendo los siguientes temas clave:
 ### [MODULO 1 - Conversación laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo1): 
 
 Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, presentaciones y negociaciones.
+- [Currículo Vitae](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/curriculo-vitae.md)
+
+- [Cartas de apresentação](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/cartas_de_apresentacao.md)
+
+- [Exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/exercicios.md)
+
 
 ### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2):  
 
