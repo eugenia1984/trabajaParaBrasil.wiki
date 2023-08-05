@@ -21,22 +21,36 @@ En este repositorio donde dejare mis prácticas de portugués con No Country.
 
 Nuestro programa se divide en 8 módulos, cubriendo los siguientes temas clave:
 
-1. [**MODULO 1**](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo1) - **Conversación laboral**: aprende a comunicarte efectivamente en situaciones laborales, como reuniones, presentaciones y negociaciones.
+### [MODULO 1 - Conversación laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo1): 
 
-2. [**MODULO 2**](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2) - **Entrevista laboral**:  adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, desde la preparación hasta las respuestas impactantes.
+Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, presentaciones y negociaciones.
 
-3.  **Práctica de situaciones laborales**: aplica tus habilidades en escenarios laborales simulados, como negociaciones,
-resolución de conflictos y trabajo en equipo.
+### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2):  
 
-4. **Portugués urgente**: aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
+Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, desde la preparación hasta las respuestas impactantes.
 
-5. **Portugués de negocios**: familiarízate con el vocabulario y las prácticas empresariales específicas de Brasil.
+### MODULO 3 - Práctica de situaciones laborales: 
 
-6. **Aspectos culturales de Brasil**: sumérgete en la rica cultura brasileña, comprendiendo su impacto en el entorno laboral
-y social.
+Aplica tus habilidades en escenarios laborales simulados, como negociaciones, resolución de conflictos y trabajo en equipo.
 
-7. **Vocabulario técnico**: amplía tu conocimiento de términos técnicos específicos de tu área profesional
+### MODULO 4 - Portugués urgente: 
 
-8. **Redacción de documentos**: aprende a redactar correos electrónicos, informes y otros documentos profesionales en portugués.
+Aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
+
+### MODULO 5 - Portugués de negocios: 
+
+Familiarízate con el vocabulario y las prácticas empresariales específicas de Brasil.
+
+### MODULO 6 - Aspectos culturales de Brasil: 
+
+Sumérgete en la rica cultura brasileña, comprendiendo su impacto en el entorno laboral y social.
+
+### MODULO 7 - Vocabulario técnico: 
+
+Amplía tu conocimiento de términos técnicos específicos de tu área profesional
+
+### MODULO 8 - Redacción de documentos: 
+
+Aprende a redactar correos electrónicos, informes y otros documentos profesionales en portugués.
 
 ---
