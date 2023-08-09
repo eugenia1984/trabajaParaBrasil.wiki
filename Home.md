@@ -63,7 +63,7 @@ Aprende a redactar correos electrónicos, informes y otros documentos profesiona
 
 ## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/>  FALSO AMIGO
 
-Hay palabras que en español tienen un significado muy distinto al Portugues -> [FALSO AMIGO](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/falso_amigo.md)
+Hay palabras que en español tienen un significado muy distinto al Portugues -> [falso amigo](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/falso_amigo.md)
 
 ---
 
