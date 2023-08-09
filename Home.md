@@ -60,3 +60,21 @@ Amplía tu conocimiento de términos técnicos específicos de tu área profesio
 Aprende a redactar correos electrónicos, informes y otros documentos profesionales en portugués.
 
 ---
+
+## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/>  [FALSO AMIGO](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/falso_amigo.md)
+
+Hay palabras que en español tienen un significado muy distinto al Portugues
+
+---
+
+## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/> Você sabía?
+
+- Se pueden ver algunos datos, curiosidades y cosas varias en: [Você sabía?](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/voce_sabia.md)
+
+---
+
+## <img width="30" height="30" src="https://img.icons8.com/color/30/hearing.png" alt="hearing"/> treinamento-auditivo
+
+En [treinamento-auditivo](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/treinamento-auditivo.md) hay link a video para entrenar el oido
+
+---
