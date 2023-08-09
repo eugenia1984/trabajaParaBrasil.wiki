@@ -34,6 +34,8 @@ Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, pr
 
 - [Adjetivos](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/adjetivos.md)
 
+- [Pronomes demostrativos e interrogativos - Qualquer - Apócope del adverbio](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/pronomes_demonstrativos_interrogativos_apocope_del_adverbio.md)
+
 ### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2):  
 
 Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, desde la preparación hasta las respuestas impactantes.
