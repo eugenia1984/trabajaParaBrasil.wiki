@@ -30,7 +30,9 @@ Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, pr
 
 - [Exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/exercicios.md)
 
--[Pronombres posesivos](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/pronomes_posesivos.md)
+- [Pronombres posesivos](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/pronomes_posesivos.md)
+
+- [Adjetivos](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/adjetivos.md)
 
 ### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2):  
 
