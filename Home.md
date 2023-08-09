@@ -40,7 +40,9 @@ Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, pr
 
 - [O alfabeto](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/o-alfabeto.md)
 
-- [Saludos y Despedidas](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/saludos_despedidas.md)
+- [Saudações e despedidas](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/saludos_despedidas.md)
+
+- [Os meses, as estações do ano e os dias da semana](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/meses_estaciones_dias_da_semana.md)
 
 ### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2):  
 
