@@ -61,9 +61,9 @@ Aprende a redactar correos electrónicos, informes y otros documentos profesiona
 
 ---
 
-## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/>  [FALSO AMIGO](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/falso_amigo.md)
+## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/>  FALSO AMIGO
 
-Hay palabras que en español tienen un significado muy distinto al Portugues
+Hay palabras que en español tienen un significado muy distinto al Portugues -> [FALSO AMIGO](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/falso_amigo.md)
 
 ---
 
@@ -73,8 +73,8 @@ Hay palabras que en español tienen un significado muy distinto al Portugues
 
 ---
 
-## <img width="30" height="30" src="https://img.icons8.com/color/30/hearing.png" alt="hearing"/> treinamento-auditivo
+## <img width="30" height="30" src="https://img.icons8.com/color/30/hearing.png" alt="hearing"/> TREINAMENTO AUDITIVO
 
-En [treinamento-auditivo](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/treinamento-auditivo.md) hay link a video para entrenar el oido
+- En [treinamento-auditivo](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/treinamento-auditivo.md) hay link a video para entrenar el oido
 
 ---
