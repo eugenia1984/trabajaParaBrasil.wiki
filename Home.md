@@ -40,6 +40,8 @@ Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, pr
 
 - [O alfabeto](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/o-alfabeto.md)
 
+- [Saludos y Despedidas](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/saludos_despedidas.md)
+
 ### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2):  
 
 Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, desde la preparación hasta las respuestas impactantes.
