@@ -93,3 +93,9 @@ Hay palabras que en español tienen un significado muy distinto al Portugues -> 
 - En [treinamento-auditivo](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/treinamento-auditivo.md) hay link a video para entrenar el oido
 
 ---
+
+## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/> VERBOS
+
+[Verbos](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/verbos.md)
+
+---
