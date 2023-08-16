@@ -54,6 +54,8 @@ Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, d
 
 - [Todo y Tudo](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo2/tudo_todo.md)
 
+- [Mas e Mais](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo2/mas_mais.md)
+
 - [ moeda brasileira: real](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo2/a_moeda_brasileira.md)
 
 - [Exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo2/exercicios.md)
