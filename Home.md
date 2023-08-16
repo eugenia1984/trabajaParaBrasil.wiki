@@ -50,6 +50,10 @@ Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, pr
 
 Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, desde la preparación hasta las respuestas impactantes.
 
+- [Escribir e-mails formales](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo2/escribir_e-mails_formales.md)
+
+- [Exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo2/exercicios.md)
+
 ### MODULO 3 - Práctica de situaciones laborales: 
 
 Aplica tus habilidades en escenarios laborales simulados, como negociaciones, resolución de conflictos y trabajo en equipo.
