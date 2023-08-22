@@ -69,6 +69,8 @@ Aplica tus habilidades en escenarios laborales simulados, como negociaciones, re
 
 - [Como conduzir uma conversa de trabaho pelo telefone](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo3/converza_telefone.md)
 
+- [exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo3/exercicios.md)
+
 ### MODULO 4 - Portugués urgente: 
 
 Aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
