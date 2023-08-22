@@ -61,7 +61,7 @@ Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, d
 - [Exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo2/exercicios.md)
 
 
-### MODULO 3 - Práctica de situaciones laborales: 
+### [MODULO 3 - Práctica de situaciones laborales:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo3) 
 
 Aplica tus habilidades en escenarios laborales simulados, como negociaciones, resolución de conflictos y trabajo en equipo.
 
