@@ -65,6 +65,10 @@ Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, d
 
 Aplica tus habilidades en escenarios laborales simulados, como negociaciones, resolución de conflictos y trabajo en equipo.
 
+- [plural](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo3/plural.md)
+
+- [Como conduzir uma conversa de trabaho pelo telefone](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo3/converza_telefone.md)
+
 ### MODULO 4 - Portugués urgente: 
 
 Aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
