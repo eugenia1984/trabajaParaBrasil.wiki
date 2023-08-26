@@ -21,7 +21,7 @@ En este repositorio donde dejare mis prácticas de portugués con No Country.
 
 Nuestro programa se divide en 8 módulos, cubriendo los siguientes temas clave:
 
-### [MODULO 1 - Conversación laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo1): 
+### [MODULO 1 - Conversación laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo1)
 
 Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, presentaciones y negociaciones.
 - [Currículo Vitae](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/curriculo-vitae.md)
@@ -46,7 +46,7 @@ Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, pr
 
 - [Informações pessoais e apresentação](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/informacion_personal_presentacion.md)
 
-### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2):  
+### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2)
 
 Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, desde la preparación hasta las respuestas impactantes.
 
@@ -61,7 +61,7 @@ Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, d
 - [Exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo2/exercicios.md)
 
 
-### [MODULO 3 - Práctica de situaciones laborales:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo3) 
+### [MODULO 3 - Práctica de situaciones laborales](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo3) 
 
 Aplica tus habilidades en escenarios laborales simulados, como negociaciones, resolución de conflictos y trabajo en equipo.
 
@@ -75,23 +75,28 @@ Aplica tus habilidades en escenarios laborales simulados, como negociaciones, re
 
 - [exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo3/exercicios.md)
 
-### [MODULO 4 - Portugués urgente:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo4) 
+
+### [MODULO 4 - Portugués urgente](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo4) 
 
 Aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
 
-### [MODULO 5 - Portugués de negocios:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo5) 
+
+### [MODULO 5 - Portugués de negocios](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo5) 
 
 Familiarízate con el vocabulario y las prácticas empresariales específicas de Brasil.
 
-### [MODULO 6 - Aspectos culturales de Brasil:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo6) 
+
+### [MODULO 6 - Aspectos culturales de Brasil](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo6) 
 
 Sumérgete en la rica cultura brasileña, comprendiendo su impacto en el entorno laboral y social.
 
-### [MODULO 7 - Vocabulario técnico:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo7) 
+
+### [MODULO 7 - Vocabulario técnico](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo7) 
 
 Amplía tu conocimiento de términos técnicos específicos de tu área profesional
 
-### [MODULO 8 - Redacción de documentos:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo8) 
+
+### [MODULO 8 - Redacción de documentos](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo8) 
 
 Aprende a redactar correos electrónicos, informes y otros documentos profesionales en portugués.
 
