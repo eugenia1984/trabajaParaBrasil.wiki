@@ -75,23 +75,23 @@ Aplica tus habilidades en escenarios laborales simulados, como negociaciones, re
 
 - [exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo3/exercicios.md)
 
-### MODULO 4 - Portugués urgente: 
+### [MODULO 4 - Portugués urgente:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo4) 
 
 Aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
 
-### MODULO 5 - Portugués de negocios: 
+### [MODULO 5 - Portugués de negocios:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo5) 
 
 Familiarízate con el vocabulario y las prácticas empresariales específicas de Brasil.
 
-### MODULO 6 - Aspectos culturales de Brasil: 
+### [MODULO 6 - Aspectos culturales de Brasil:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo6) 
 
 Sumérgete en la rica cultura brasileña, comprendiendo su impacto en el entorno laboral y social.
 
-### MODULO 7 - Vocabulario técnico: 
+### [MODULO 7 - Vocabulario técnico:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo7) 
 
 Amplía tu conocimiento de términos técnicos específicos de tu área profesional
 
-### MODULO 8 - Redacción de documentos: 
+### [MODULO 8 - Redacción de documentos:](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo8) 
 
 Aprende a redactar correos electrónicos, informes y otros documentos profesionales en portugués.
 
