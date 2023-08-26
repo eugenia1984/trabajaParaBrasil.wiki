@@ -46,6 +46,7 @@ Aprende a comunicarte efectivamente en situaciones laborales, como reuniones, pr
 
 - [Informações pessoais e apresentação](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo1/informacion_personal_presentacion.md)
 
+
 ### [MODULO 2 - Entrevista laboral](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo2)
 
 Adquiere las habilidades necesarias para destacarte en entrevistas de trabajo, desde la preparación hasta las respuestas impactantes.
@@ -79,6 +80,8 @@ Aplica tus habilidades en escenarios laborales simulados, como negociaciones, re
 ### [MODULO 4 - Portugués urgente](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo4) 
 
 Aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
+
+- [Verbos que demonstram responsabilidade / Palavras que refletem valores da empresa / Adjetivos que mostrem paixão / Verbos fortes para demonstrar liderança](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo4/tema1.md)
 
 
 ### [MODULO 5 - Portugués de negocios](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo5) 
