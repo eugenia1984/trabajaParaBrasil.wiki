@@ -139,3 +139,9 @@ Hay palabras que en español tienen un significado muy distinto al Portugues -> 
 - [Contrações](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/contracoes.md)
 
 ---
+
+## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/> GLOSARIO TECNOLOGIA
+
+- [GLOSARIO TECNOLOGIA](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/glosario_tecnologia.md)
+
+---
