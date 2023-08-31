@@ -134,9 +134,11 @@ Hay palabras que en español tienen un significado muy distinto al Portugues -> 
 
 ## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/> VERBOS
 
-[Verbos](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/verbos.md)
+- [Verbos](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/verbos.md)
 
-- [Vos Pasiva](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/voz_pasiva.md)
+- [Voz Pasiva](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/voz_pasiva.md)
+
+- [Futuro do presente composto](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/futuro_do_presente_composto.md)
 
 ---
 
