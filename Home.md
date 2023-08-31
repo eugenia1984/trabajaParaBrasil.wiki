@@ -136,6 +136,8 @@ Hay palabras que en español tienen un significado muy distinto al Portugues -> 
 
 [Verbos](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/verbos.md)
 
+- [Vos Pasiva](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/voz_pasiva.md)
+
 ---
 
 ## <img width="30" height="30" src="https://img.icons8.com/nolan/30/form.png" alt="form"/> Contrações
