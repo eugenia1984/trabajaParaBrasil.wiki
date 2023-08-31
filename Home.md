@@ -89,6 +89,8 @@ Aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
 
 -  [Palavras com sílaba tônica diferente. (heterotônicas)](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo4/tema5.md)
 
+- [Leitura](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo4/tema6.md)
+
 - [Exercícios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo4/tema4.md)
 
 ### [MODULO 5 - Portugués de negocios](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo5) 
