@@ -97,6 +97,9 @@ Aprende frases y vocabulario útiles para situaciones urgentes y cotidianas.
 
 Familiarízate con el vocabulario y las prácticas empresariales específicas de Brasil.
 
+- [Reuniões de trabalho](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo5/reuni%C3%B5es_de_trabalho.md)
+
+- [Exercicios](https://github.com/eugenia1984/trabajaParaBrasil/blob/main/modulo5/exercicios.md)
 
 ### [MODULO 6 - Aspectos culturales de Brasil](https://github.com/eugenia1984/trabajaParaBrasil/tree/main/modulo6) 
 
